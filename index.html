@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intranet AiasMelfi - Portale Aziendale</title>
+    <meta name="description" content="Portale intranet aziendale AiasMelfi per l'accesso ai servizi interni: protocollo e gestione dipendenti.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        .container {
+            min-height: 100vh;
+        }
+
+        /* Header */
+        .header {
+            background-color: #f1f5f9;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 1.5rem 0;
+        }
+
+        .header-content {
+            max-width: 72rem;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo {
+            height: 5rem;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* Main Content */
+        .main {
+            max-width: 64rem;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+
+        .title-section {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .main-title {
+            font-size: 1.875rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 1rem;
+        }
+
+        .subtitle {
+            font-size: 1.125rem;
+            color: #64748b;
+        }
+
+        /* Navigation Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            max-width: 32rem;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 768px) {
+            .cards-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .nav-card {
+            background-color: #f1f5f9;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.5rem;
+            padding: 2rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .nav-card:hover {
+            background-color: #e2e8f0;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-card:active {
+            transform: translateY(0);
+            background-color: #cbd5e1;
+        }
+
+        .card-icon {
+            height: 4rem;
+            width: 4rem;
+            object-fit: contain;
+            margin-bottom: 1rem;
+            transition: transform 0.2s ease;
+        }
+
+        .nav-card:hover .card-icon {
+            transform: scale(1.05);
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 0.5rem;
+            transition: color 0.2s ease;
+        }
+
+        .nav-card:hover .card-title {
+            color: #1d4ed8;
+        }
+
+        .card-description {
+            font-size: 0.875rem;
+            color: #64748b;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .main {
+                padding: 2rem 1rem;
+            }
+            
+            .main-title {
+                font-size: 1.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            .nav-card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <img 
+                    src="public/assets/logo_1758313707361.webp" 
+                    alt="AiasMelfi - Associazione Italiana Assistenza Spastici" 
+                    class="logo"
+                >
+            </div>
+        </header>
+        
+        <!-- Main Content -->
+        <main class="main">
+            <div class="title-section">
+                <h1 class="main-title">
+                    Portale Aziendale
+                </h1>
+                <p class="subtitle">
+                    Accedi ai servizi e alle risorse aziendali di AiasMelfi
+                </p>
+            </div>
+
+            <!-- Navigation Cards -->
+            <div class="cards-grid">
+                <!-- Dipendente/Collaboratore Card -->
+                <div class="nav-card" onclick="navigateTo('Dipendente/Collaboratore', 'https://hr.aiasmelfi.it')">
+                    <img 
+                        src="public/assets/HR_employee_icon_bcfba1e9.png" 
+                        alt="Icona Risorse Umane - Gestione dipendenti"
+                        class="card-icon"
+                    >
+                    <h2 class="card-title">
+                        Dipendente/Collaboratore
+                    </h2>
+                    <p class="card-description">
+                        Clicca per accedere
+                    </p>
+                </div>
+                
+                <!-- Protocollo Card -->
+                <div class="nav-card" onclick="navigateTo('Protocollo', 'http://proto.aiasmelfi.it')">
+                    <img 
+                        src="public/assets/proto_1758313931792.png" 
+                        alt="Icona Protocollo - Gestione documenti"
+                        class="card-icon"
+                    >
+                    <h2 class="card-title">
+                        Protocollo
+                    </h2>
+                    <p class="card-description">
+                        Clicca per accedere
+                    </p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function navigateTo(title, url) {
+            console.log('Navigating to ' + title + ': ' + url);
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+    </script>
+</body>
+</html>
