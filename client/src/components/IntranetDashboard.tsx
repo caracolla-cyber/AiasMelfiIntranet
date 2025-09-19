@@ -34,11 +34,6 @@ export default function IntranetDashboard() {
           />
         </div>
 
-        <div className="mt-16 text-center">
-          <p className="text-muted-foreground text-sm">
-            Per assistenza tecnica contatta l'amministratore di sistema
-          </p>
-        </div>
       </main>
     </div>
   );
