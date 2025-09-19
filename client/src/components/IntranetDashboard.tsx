@@ -20,17 +20,17 @@ export default function IntranetDashboard() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto">
           <NavigationCard
-            title="Protocollo"
-            href="http://proto.aiasmelfi.it"
-            icon={protoIconUrl}
-            iconAlt="Icona Protocollo - Gestione documenti"
-          />
-          
-          <NavigationCard
             title="Dipendente/Collaboratore"
             href="https://hr.aiasmelfi.it"
             icon={hrIconUrl}
             iconAlt="Icona Risorse Umane - Gestione dipendenti"
+          />
+          
+          <NavigationCard
+            title="Protocollo"
+            href="http://proto.aiasmelfi.it"
+            icon={protoIconUrl}
+            iconAlt="Icona Protocollo - Gestione documenti"
           />
         </div>
 
